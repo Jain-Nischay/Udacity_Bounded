@@ -1,0 +1,6 @@
+{"error":"Unexpected token 'P', \"Perfect! I\"... is not valid JSON","level":"error","message":"Error during review of PR #1","service":"code-review-system","timestamp":"2026-11-12 07:34:31"}
+{"error":"Unexpected token 'P', \"Perfect! N\"... is not valid JSON","level":"error","message":"Error during review of PR #1","service":"code-review-system","timestamp":"2026-11-12 08:23:15"}
+{"error":"Could not parse JSON from output: Perfect! I've completed a comprehensive code review of PR #1 in the udacity/cd14715-simple-todo-app ...","level":"error","message":"Error during review of PR #1","service":"code-review-system","timestamp":"2026-11-12 08:39:52"}
+{"error":"UNKNOWN_ERROR","level":"error","message":"Error during review of PR #1","service":"code-review-system","timestamp":"2026-11-12 08:48:27"}
+{"error":"UNKNOWN_ERROR","level":"error","message":"Error during review of PR #2","service":"code-review-system","timestamp":"2026-11-12 09:07:56"}
+{"error":"UNKNOWN_ERROR","level":"error","message":"Error during review of PR #3","service":"code-review-system","timestamp":"2026-11-12 09:34:01"}

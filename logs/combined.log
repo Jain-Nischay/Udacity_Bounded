@@ -1,0 +1,22 @@
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #1","service":"code-review-system","timestamp":"2026-11-12 07:00:15"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #1","service":"code-review-system","timestamp":"2026-11-12 07:32:24"}
+{"error":"Unexpected token 'P', \"Perfect! I\"... is not valid JSON","level":"error","message":"Error during review of PR #1","service":"code-review-system","timestamp":"2026-11-12 07:34:31"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #1","service":"code-review-system","timestamp":"2026-11-12 08:16:14"}
+{"error":"Unexpected token 'P', \"Perfect! N\"... is not valid JSON","level":"error","message":"Error during review of PR #1","service":"code-review-system","timestamp":"2026-11-12 08:23:15"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #1","service":"code-review-system","timestamp":"2026-11-12 08:31:48"}
+{"error":"Could not parse JSON from output: Perfect! I've completed a comprehensive code review of PR #1 in the udacity/cd14715-simple-todo-app ...","level":"error","message":"Error during review of PR #1","service":"code-review-system","timestamp":"2026-11-12 08:39:52"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #1","service":"code-review-system","timestamp":"2026-11-12 08:45:34"}
+{"error":"UNKNOWN_ERROR","level":"error","message":"Error during review of PR #1","service":"code-review-system","timestamp":"2026-11-12 08:48:27"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #1","service":"code-review-system","timestamp":"2026-11-12 08:52:19"}
+{"level":"info","message":"Successfully generated and validated report for PR #1","service":"code-review-system","timestamp":"2026-11-12 08:58:37"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #2","service":"code-review-system","timestamp":"2026-11-12 09:00:08"}
+{"error":"UNKNOWN_ERROR","level":"error","message":"Error during review of PR #2","service":"code-review-system","timestamp":"2026-11-12 09:07:56"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #2","service":"code-review-system","timestamp":"2026-11-12 09:15:50"}
+{"level":"info","message":"Successfully generated and validated report for PR #2","service":"code-review-system","timestamp":"2026-11-12 09:24:46"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #3","service":"code-review-system","timestamp":"2026-11-12 09:25:22"}
+{"level":"warn","message":"Text buffer extraction failed initial parse, retrying normalization...","service":"code-review-system","timestamp":"2026-11-12 09:34:01"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #3","service":"code-review-system","timestamp":"2026-11-12 09:54:42"}
+{"level":"warn","message":"Initial JSON extraction failed, using synthesized report recovery...","service":"code-review-system","timestamp":"2026-11-12 10:02:03"}
+{"level":"info","message":"Successfully generated and validated report for PR #3","service":"code-review-system","timestamp":"2026-11-12 10:02:03"}
+{"level":"info","message":"Starting code review orchestration for udacity/cd14715-simple-todo-app PR #3","service":"code-review-system","timestamp":"2026-11-12 12:11:23"}
+{"level":"info","message":"Successfully generated and validated report for PR #3","service":"code-review-system","timestamp":"2026-11-12 12:23:09"}
